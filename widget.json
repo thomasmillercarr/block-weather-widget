@@ -1,0 +1,33 @@
+{
+ "skill": "070e2f67.512ca081",
+ "harness": "1.1",
+ "name": "Block Weather",
+ "prompt": "A weather widget in a bold, playful style like my reference screenshots (huge condensed numbers, flat colour blocks, playful weather shapes) that updates with my location, uses Met Office data, works in every size, and is as lightweight as possible. I want to customise its colours, text, font and weather images. The weather shapes animate lightly and playfully, with smooth springy motion, whenever the weather or temperature changes or I refresh.",
+ "look": {
+  "level": 4,
+  "style": "Block Forecast",
+  "idea": "How warm it is here, and what's coming",
+  "hero": "The temperature under the place name",
+  "archetype": "number",
+  "palette": "meaning: 1 flat ground by weather and hour, dark or white ink, 1 bright flat weather shape",
+  "type": "default, heavy compressed temperature"
+ },
+ "hosts": [
+  "api.open-meteo.com"
+ ],
+ "location": true,
+ "settings": [],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 60
+  },
+  {
+   "kind": "poll",
+   "origin": "inferred",
+   "minutes": 30
+  }
+ ]
+}
